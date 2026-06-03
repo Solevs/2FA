@@ -11,9 +11,9 @@
 ## Universidad Tecnológica de Panamá
 
 **Facultad:** Facultad de Ingeniería en Sistemas  
-**Curso:** Desarrollo Web VII  
+**Curso:** Desarrollo de Software VII  
 **Laboratorio:** Autenticación con 2FA  
-**Estudiante:** Ahmed Diaz  
+**Estudiantes:** Ahmed Diaz y Jorge Osorio
 **Instructor:** Ing. Irina Fong  
 **Periodo:** I Semestre 2026  
 
