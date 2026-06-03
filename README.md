@@ -715,27 +715,95 @@ Se comprobó que los formularios tienen token CSRF y que el sistema valida dicho
 
 ---
 
-## Capturas 
+## Evidencias del Laboratorio
 
+### Formulario de registro
 
-```txt
-docs/img/01-repositorio-github.png
-docs/img/02-show-grants-auth-app.png
-docs/img/03-registro-usuario.png
-docs/img/04-validacion-correo-duplicado.png
-docs/img/05-validacion-contrasenas.png
-docs/img/06-tabla-usuarios-phpmyadmin.png
-docs/img/07-hashmagic-encriptado.png
-docs/img/08-secret-2fa-null.png
-docs/img/09-login.png
-docs/img/10-activar-2fa-qr.png
-docs/img/11-google-authenticator.png
-docs/img/12-verificar-2fa.png
-docs/img/13-home-acceso-concedido.png
-docs/img/14-codigo-incorrecto.png
-docs/img/15-hashmagic-test.png
-docs/img/16-css-formularios.png
-```
+![Formulario de registro](docs/img/registro.png)
+
+---
+
+### Validación de correo duplicado
+
+![Validación de correo duplicado](docs/img/correoregistrado.png)
+
+---
+
+### Validación de contraseñas coincidentes
+
+![Validación de contraseñas coincidentes](docs/img/validacion.png)
+
+---
+
+### Inicio de sesión
+
+![Inicio de sesión](docs/img/login.png)
+
+---
+
+### Activación de 2FA con código QR
+
+![Activación 2FA con QR](docs/img/2fa.png)
+
+---
+
+### Cuenta agregada en Google Authenticator
+
+![Google Authenticator](docs/img/google.png)
+
+---
+
+### Pantalla de verificación 2FA
+
+![Verificación 2FA](docs/img/verificar.png)
+
+---
+
+### Acceso concedido
+
+![Acceso concedido](docs/img/concedido.png)
+
+---
+
+### Acceso denegado por código incorrecto
+
+![Código incorrecto](docs/img/denegado.png)
+
+---
+
+### Interfaz para generar HashMagic
+
+![Interfaz HashMagic](docs/img/hash.png)
+
+---
+
+### Validación correcta de HashMagic
+
+![HashMagic válido](docs/img/hashcorrecto.png)
+
+---
+
+### Clase FormularioRegistro
+
+![Clase FormularioRegistro](docs/img/formulario.png)
+
+---
+
+### Clase CSRFProtection
+
+![Clase CSRFProtection](docs/img/protection.png)
+
+---
+
+### Usuario de base de datos con privilegios mínimos
+
+![Privilegios mínimos auth_app](docs/img/user.png)
+
+---
+
+### Tabla usuarios registrando datos
+
+![Tabla usuarios](docs/img/usuarios.png)
 
 ---
 
